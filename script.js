@@ -37,7 +37,7 @@
     open.type = 'button';
     open.setAttribute('aria-label', `Открыть ${photo.name}`);
     const img = document.createElement('img');
-    img.src = photo.src;
+    img.src = photo.thumb || photo.src;
     img.alt = photo.name;
     img.loading = 'lazy';
     open.append(img);
